@@ -4,6 +4,20 @@
 
 Built as a hands-on DevOps engineering project using Python, pytest, Docker, Docker Compose, and GitHub Actions.
 
+## Screenshots
+
+### 1. System Health Check
+![System Health Check](assets/screenshots/system-health-check.webp)
+
+### 2. Resource Monitoring
+![Resource Monitoring](assets/screenshots/resource-monitoring.webp)
+
+### 3. JSON Metrics Report
+![JSON Metrics Report](assets/screenshots/json-metrics-report.webp)
+
+### 4. Docker Build
+![Docker Build](assets/screenshots/docker-build.webp)
+
 ## Features
 
 - **System Health Checks** — Report operating system, Python version, and disk information.
